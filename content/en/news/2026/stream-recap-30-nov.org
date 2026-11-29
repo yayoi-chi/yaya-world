@@ -17,14 +17,14 @@ So, we went out for a hunt and when we came back everything was torched. We then
 <iframe width="560" height="315" src="https://www.youtube.com/embed/m8P_M39DNMU?si=hnZmbEIZLIn5DKjR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Genshin Impact
-
+Mysteries abound! We went to the theatre for a special preview only to end up trapped. We have lost four people in two nights. How many more victims will there be? Can this truly be of a supernatural origin? Find out next time!
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/agd-VnChx0Y?si=qv1gz-eotW63NIds" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Danganronpa 2
-
+This case was cwazy with lots of twists and turns, but we figured out who the keeler was. We even figured out how the crime was committed. I am not sure was should trust his motives, but I suppose we didn't really even need to know them. On to the next case!
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UKD_9twb-l4?si=Yk1dQhYZv7gASnb3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 * Next Week
 (summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
