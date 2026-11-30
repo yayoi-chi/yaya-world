@@ -5,12 +5,12 @@
 #+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: I think we had a good week. I finished my New Year's kimono pretty dang quickly and, while I still need to rig it, I think I still have time to redesign my Christmas dress. I also had three game streams this week, because we had two streams on Saturday! Starting Tales of Phantasia was fun no?
 
 * Art Streams
 We finished the kimono! I am seriously thinking the kimono is my second favorite outfit now. I'll see for sure wants I see it move. I don't think anything will dethrone my Power Up! though! Anyway, that was so quick. Maybe I'll have time for my Christmas dress too!
 * Game Streams
-
+We started Tales of Phantasia! I've had this game /forever/, but I had started playing it off-stream just recently. I love this series and this is the first in it so It has been great to play. We also made some progress in Genshin Impact. Paimon is feeling better, but something is still making her feel sick. We also finished Case 04 in Danganronpa 2. It'll be a bit before we start the next one though.
 ** Tales of Phantasia
 So, we went out for a hunt and when we came back everything was torched. We then ended up in prison, met a girl, escaped and somehow ended up 100 years back in time. Sounds like pretty typical day for a JRPG protag, no?
 #+begin_export html
@@ -27,7 +27,7 @@ This case was cwazy with lots of twists and turns, but we figured out who the ke
 <iframe width="560" height="315" src="https://www.youtube.com/embed/UKD_9twb-l4?si=Yk1dQhYZv7gASnb3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
+We're going to try four streams this week! The quarter is ramping down so I don't have as much to do for school so, more streams. We'll also be returning to Tales of Phantasia and Genshin Impact. Hope all the kittens stay warm in Shezhneya! Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
 [[/~yayoi/images/schedules/2026/30Nov.png]]
 | Date   | Time             | What's streaming   | Where its streaming |
