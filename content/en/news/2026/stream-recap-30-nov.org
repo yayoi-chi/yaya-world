@@ -10,14 +10,14 @@
 * Art Streams
 We finished the kimono! I am seriously thinking the kimono is my second favorite outfit now. I'll see for sure wants I see it move. I don't think anything will dethrone my Power Up! though! Anyway, that was so quick. Maybe I'll have time for my Christmas dress too!
 * Game Streams
-We started Tales of Phantasia! I've had this game /forever/, but I had started playing it off-stream just recently. I love this series and this is the first in it so It has been great to play. We also made some progress in Genshin Impact. Paimon is feeling better, but something is still making her feel sick. We also finished Case 04 in Danganronpa 2. It'll be a bit before we start the next one though.
+We started Tales of Phantasia! I've had this game /forever/, but I had started playing it off-stream just recently. I love this series and this is the first in it, so It has been great to play. We also made some progress in Genshin Impact. Paimon is feeling better, but something is still making her feel sick. We also finished Case 04 in Danganronpa 2. It'll be a bit before we start the next one though.
 ** Tales of Phantasia
 So, we went out for a hunt and when we came back everything was torched. We then ended up in prison, met a girl, escaped and somehow ended up 100 years back in time. Sounds like pretty typical day for a JRPG protag, no?
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/m8P_M39DNMU?si=hnZmbEIZLIn5DKjR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Genshin Impact
-Mysteries abound! We went to the theatre for a special preview only to end up trapped. We have lost four people in two nights. How many more victims will there be? Can this truly be of a supernatural origin? Find out next time!
+Mysteries abound! We went to the theatre for a special preview, only to end up trapped. We have lost four people in two nights. How many more victims will there be? Can this truly be of a supernatural origin? Find out next time!
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/agd-VnChx0Y?si=qv1gz-eotW63NIds" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
