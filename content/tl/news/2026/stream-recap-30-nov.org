@@ -1,0 +1,36 @@
+#+TITLE: Stream Recap: 30 Nov
+#+DATE: 2026-11-23T10:25:55-08:00
+#+DRAFT: false
+#+DESCRIPTION:
+#+TAGS[]: stream recap news
+#+KEYWORDS[]:
+#+SLUG:
+#+SUMMARY: Magaling na itong linggo, 'di? Tapos na ang aking New Year's kimono. Kaya, mag-du-draw tayo ang aking Christmas dress. Mayroon tayo rin tatlong na mga streams, dahil dahil mayroon dalwa sa Sabido! Magaling ang pagsisimula ng Tales of Phantasia, 'di?
+
+* Art Streams
+Tapos na ang kimono \ ( ^ o ^ ) / Ganda ganda siya! Kailangan ko pa rin itong i-animate, pero Magsisimula tayo ng aking Chirstmas dress ngayon.
+* Game Streams
+Nagsimula rin tayo Tales of Phantasia. Nag-play ko itong videogame noong bata pa ako. Gusto ko itong series. Nag-play rin tayo Genshin Impact. Mas maayos na ang kalagayan ni Paimon, pero may epekto pa rin sa kanya. Sa Danganronpa 2, natapos ang Case 04 natin! Tingnan ang mga video sa ibaba.
+** Tales of Phantasia
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/m8P_M39DNMU?si=hnZmbEIZLIn5DKjR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Genshin Impact
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/agd-VnChx0Y?si=qv1gz-eotW63NIds" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Danganronpa 2
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UKD_9twb-l4?si=Yk1dQhYZv7gASnb3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Sa susunod na linggo, susubukan natin ang apat na stream! Mag-pu-play tayo ng Tales of Phantasia at Genshin Impact. Sana manatiling mainit ang lahat ng aking mga kittens sa Snezhnaya! Manood nang live sa [[https://www.twitch.tv/yayoi_chi][Twitch]] at magsiyasat kayo ang aking arkibos sa [[https://odysee.com/@yayoivt:8][Odysee]].
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/2026/30Nov.png]]
+| Araw   | Oras             | Ano                | Saan                |
+|--------+------------------+--------------------+---------------------|
+| 30 Nov | 3 PM ET/12 PM PT | Art                | Twitch eksklusibo!  |
+| 1 Dec  | 3 PM ET/12 PM PT | Art                | Twitch eksklusibo!  |
+| 3 Dec  | 3 PM ET/12 PM PT | Tales of Phantasia | Twitch at YouTube   |
+| 5 Dec  | 3 PM ET/12 PM PT | Genshin Impact     | Twitch at YouTube   |
+

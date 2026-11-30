@@ -18,7 +18,7 @@ Nagpatingin na si Paimon sa isang doktor. Kailangan lang niya ng pahinga. Nakaus
 Gusto ko sanang mag-es-stream apat na araw sa itong linngo, pero may Thanksgiving din tayo ngayong linggo. Mayroon pa rin apat na stream tayo. Kasi, mag-es-stream ako dalwang na stream sa sabado! Mag-pu-play ako ang isang "Tales of.." na game rin! Manood nang live sa [[https://www.twitch.tv/yayoi_chi][Twitch]] at magsiyasat kayo ang aking arkibos sa [[https://odysee.com/@yayoivt:8][Odysee]].
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
 [[/~yayoi/images/schedules/2026/23Nov.png]]
-| Date   | Time             | What's streaming             | Where its streaming |
+| Araw   | Oras             | Ano                          | Saan                |
 |--------+------------------+------------------------------+---------------------|
 | 23 Nov | 3 PM ET/12 PM PT | Art                          | Twitch eksklusibo!  |
 | 24 Nov | 3 PM ET/12 PM PT | Tales of...(Kittens' Choice) | Twitch at YouTube   |
