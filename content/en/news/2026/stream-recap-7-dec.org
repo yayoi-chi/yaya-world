@@ -13,10 +13,10 @@ I decided to make a quick change to my kimono, but that didn't take took long. W
 It is really hard to see a white dress on a white background! There were a lot of things that didn't quite line up right from last time. Fortunately, I was able to get a darker area around the outfit so I can see better and make changes as I finished up the shoe straps, tights, and all the shading. I also managed to finish! I have both outfits ready for rigging!
 * Game Streams
 
-** Game Title 1
-
+** Tales of Phantasia
+We were able to help the sylphs. In exchange they contracted with Klarth giving us magic! We also met a girl named Lia who may or may not be a girl named Lia. Well, is complicated. No snow yet though, but we did board DA SHIIIP!!
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/byzENRlknQE?si=SmhxB4LJNuWwguVW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Game Title 2
 
