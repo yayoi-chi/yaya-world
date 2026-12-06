@@ -18,13 +18,11 @@ We were able to help the sylphs. In exchange they contracted with Klarth giving 
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/byzENRlknQE?si=SmhxB4LJNuWwguVW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Game Title 2
-
+** Genshin Impact
+Apparently the mystery at the theatre was...well...something. I can't say exactly what, but it involves literally everyone dying, but not permanently, and well, the Ruler of Death and I dunno, it was a LOT. We got a lot of nice precious scenes with Paimon and Lumine though. Oh! And Paimon is all better!
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MGu_XmGlHZg?si=s7pAa_XSNdWWHa1V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Copy and paste the five lines above for more titles
-DON'T forget to delete these two lines!!
 * Next Week
 (summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
