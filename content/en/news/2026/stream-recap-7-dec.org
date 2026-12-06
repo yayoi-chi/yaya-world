@@ -24,9 +24,11 @@ Apparently the mystery at the theatre was...well...something. I can't say exactl
 <iframe width="560" height="315" src="https://www.youtube.com/embed/MGu_XmGlHZg?si=s7pAa_XSNdWWHa1V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
+(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
-[[/~yayoi/images/schedules/20XX/XMon.png]]
-| Date | Time | What's streaming | Where its streaming |
-|------+------+------------------+---------------------|
-|      |      |                  |                     |
+[[/~yayoi/images/schedules/2026/7Dec.png]]
+| Date   | Time             | What's streaming   | Where its streaming |
+|--------+------------------+--------------------+---------------------|
+| 7 Dec  | 3 PM ET/12 PM PT | Art                | Twitch exclusive!   |
+| 8 Dec  | 3 PM ET/12 PM PT | Tales of Phantasia | Twitch and YouTube  |
+| 10 Dec | 3 PM ET/12 PM PT | Danganronpa 2      | Twitch and YouTube  |
