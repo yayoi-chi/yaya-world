@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://onigirionegai.info/~yayoi/tl/news/</loc>
-    <lastmod>2026-11-23T10:25:55-08:00</lastmod>
+    <lastmod>2026-11-30T10:36:00-08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
@@ -13,6 +13,37 @@
                 rel="alternate"
                 hreflang="tl"
                 href="https://onigirionegai.info/~yayoi/tl/news/"
+                />
+  </url><url>
+    <loc>https://onigirionegai.info/~yayoi/tl/news/2026/stream-recap-7-dec/</loc>
+    <lastmod>2026-11-30T10:36:00-08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://onigirionegai.info/~yayoi/news/2026/stream-recap-7-dec/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="tl"
+                href="https://onigirionegai.info/~yayoi/tl/news/2026/stream-recap-7-dec/"
+                />
+  </url><url>
+    <loc>https://onigirionegai.info/~yayoi/tl/</loc>
+    <lastmod>2026-11-30T10:36:00-08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="jp"
+                href="https://onigirionegai.info/~yayoi/jp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://onigirionegai.info/~yayoi/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="tl"
+                href="https://onigirionegai.info/~yayoi/tl/"
                 />
   </url><url>
     <loc>https://onigirionegai.info/~yayoi/tl/tags/news/</loc>
@@ -83,24 +114,6 @@
                 rel="alternate"
                 hreflang="tl"
                 href="https://onigirionegai.info/~yayoi/tl/tags/"
-                />
-  </url><url>
-    <loc>https://onigirionegai.info/~yayoi/tl/</loc>
-    <lastmod>2026-11-23T10:25:55-08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="jp"
-                href="https://onigirionegai.info/~yayoi/jp/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://onigirionegai.info/~yayoi/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="tl"
-                href="https://onigirionegai.info/~yayoi/tl/"
                 />
   </url><url>
     <loc>https://onigirionegai.info/~yayoi/tl/news/2026/stream-recap-23-nov/</loc>
