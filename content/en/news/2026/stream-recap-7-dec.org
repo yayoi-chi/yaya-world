@@ -5,14 +5,12 @@
 #+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: I did it again! I made a new outfit in just two streams! With any luck at all I'll be able to use my Christmas dress before Christmas. This might make this the first year I am able to use both winter outfits. Oh! We also did some gaming this week. Actually we played two games, Tales of Phantasia and Genshin Impact. Paimon seems to be all better now.
 
 * Art Streams
-I decided to make a quick change to my kimono, but that didn't take took long. We started the Christmas dress and actually made it through all the basic design. There's a *lot* of detail on this one, but it is subtle and should be manageable. I do like this outfit, but it isn't as highly ranked as some of my others. Still fun to draw!
-
-It is really hard to see a white dress on a white background! There were a lot of things that didn't quite line up right from last time. Fortunately, I was able to get a darker area around the outfit so I can see better and make changes as I finished up the shoe straps, tights, and all the shading. I also managed to finish! I have both outfits ready for rigging!
+I decided to make a quick change to my kimono, but that didn't take took long. We started the Christmas dress and actually made it through all the basic design in one stream. There's a *lot* of detail on this one, but it is subtle and should be manageable. It was really hard to see a white dress on a white background! Fortunately, I was able to get a darker area around the outfit so I can see better and make changes as I finished everything up! I have both outfits ready for rigging!
 * Game Streams
-
+Two game streams this week! We were able to help the sylphs and gain a summon for Klarth in Tales of Phantasia. We also met a new girl and boarded DA SHIIP. Shezhnaya saw us discover a rather uncomfortable truth and a startling revelation.
 ** Tales of Phantasia
 We were able to help the sylphs. In exchange they contracted with Klarth giving us magic! We also met a girl named Lia who may or may not be a girl named Lia. Well, is complicated. No snow yet though, but we did board DA SHIIIP!!
 #+begin_export html
@@ -24,7 +22,7 @@ Apparently the mystery at the theatre was...well...something. I can't say exactl
 <iframe width="560" height="315" src="https://www.youtube.com/embed/MGu_XmGlHZg?si=s7pAa_XSNdWWHa1V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
+Short week again. I'll be a bit busy finishing up things for the quarter as well as trying to get caught up on streaming homework. I think we'll still have fun with art and returning to Tales of Phantasia and Danganronpa 2 though. Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
 [[/~yayoi/images/schedules/2026/7Dec.png]]
 | Date   | Time             | What's streaming   | Where its streaming |

@@ -1,8 +1,30 @@
-#+TITLE: Stream Recap 7 Dec
+#+TITLE: Stream Recap: 7 Dec
 #+DATE: 2026-11-30T10:36:00-08:00
 #+DRAFT: false
 #+DESCRIPTION:
 #+TAGS[]:
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: Nagawa ko na naman! Nakadrowing ako ng bagong damit sa dalawang stream lang! Kung papalarin ko, magagamit ko ang Christmas dress ko bago mag-Pasko. Baka ito na ang unang taon na magagamit ko ang dalawang damit pang-taglamig. Nag-play rin tayo ng mga videogame ngayong linggo. Sa totoo lang, nag-play tayo ng dalawang videogame, ang Tales of Phantasia at Genshin Impact. Mukhang mas maayos na ngayon si Paimon.
+
+* Art Streams
+Napagpasyahan kong mabilis na palitan ang aking kimono, ngunit hindi iyon nagtagal. Sinimulan natin ang Christmas dress at natapos natin ang lahat ng pangunahing disenyo nang sabay-sabay. Maraming detalye dito, ngunit banayad lamang ito at dapat ay maayos naman. Napakahirap talagang makakita ng puting damit na may puting background! Handa na ang dalawang damit ko para sa rigging!
+* Game Streams
+Dalawang na mga stream sa itong linggo! Tinulungan natin ang mga sylph at binigyan si Klarth ng bagong kontrata sa Tales of Phantasia. May nakilala rin kaming bagong tao, ang babae nagngangalang ng Lia o Arche? 'di ko alam. Sa Genshin Impact at sa Snezhnaya na natuklasan natin ang isang nakakabahalang katotohanan at ang nakakagulat na pagbubunyag!
+** Tales of Phantasia
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/byzENRlknQE?si=SmhxB4LJNuWwguVW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Genshin Impact
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MGu_XmGlHZg?si=s7pAa_XSNdWWHa1V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Maikli rin ang itong linggo. Mabibisi ako. Katapusan na ng quarter. Mag-ho-homework nalang ako! Pero, Mag-es-stream rin tayo, pero tatlong na stream nalang. Mag-pu-play naman tayo Tales of Phantasia at Danganronpa 2. Manood nang live sa [[https://www.twitch.tv/yayoi_chi][Twitch]] at magsiyasat kayo ang aking arkibos sa [[https://odysee.com/@yayoivt:8][Odysee]].
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/2026/7Dec.png]]
+| Araw   | Oras             | Ano                | Saan                |
+|--------+------------------+--------------------+---------------------|
+| 7 Dec  | 3 PM ET/12 PM PT | Art                | Twitch eksklusibo!  |
+| 8 Dec  | 3 PM ET/12 PM PT | Tales of Phantasia | Twitch at YouTube   |
+| 10 Dec | 3 PM ET/12 PM PT | Danganronpa 2      | Twitch at YouTube   |
