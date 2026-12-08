@@ -1,8 +1,32 @@
-#+TITLE: Stream Recap 14 Dec
+#+TITLE: Stream Recap: 14 Dec
 #+DATE: 2026-12-07T10:25:26-08:00
 #+DRAFT: false
 #+DESCRIPTION:
-#+TAGS[]:
+#+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
 #+SUMMARY:
+
+* Art Streams
+It was time to start a new project. I had discovered something interesting before though. Something that I think confused me a little when it comes to drawing jackets and blouses. I think I fixed everything with my Christmas dress at least. I didn't get as far as a wanted on the new piece though. We got time so it should be fine!
+* Game Streams
+
+** Game Title 1
+
+#+begin_export html
+
+#+end_export
+** Game Title 2
+
+#+begin_export html
+
+#+end_export
+** Copy and paste the five lines above for more titles
+DON'T forget to delete these two lines!!
+* Next Week
+(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/20XX/XMon.png]]
+| Date | Time | What's streaming | Where its streaming |
+|------+------+------------------+---------------------|
+|      |      |                  |                     |
