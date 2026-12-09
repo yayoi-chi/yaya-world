@@ -11,10 +11,10 @@
 It was time to start a new project. I had discovered something interesting before though. Something that I think confused me a little when it comes to drawing jackets and blouses. I think I fixed everything with my Christmas dress at least. I didn't get as far as a wanted on the new piece though. We got time so it should be fine!
 * Game Streams
 
-** Game Title 1
-
+** Tales of Phantasia
+After finally finding Arche we ended up with a half-elf in our party and that means someone who can use magic. I mean there is Klarth, but that's not the same thing. Arche also helped us board the right ship to get to the Mora Gallery, but, well some things happened and we ended up a bit side-tracked. Also, just where is this gallery!?
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/a6CFQ9bXWfA?si=QtLltRXuemeZMqsT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Game Title 2
 
