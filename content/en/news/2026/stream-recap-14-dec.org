@@ -16,15 +16,13 @@ After finally finding Arche we ended up with a half-elf in our party and that me
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/a6CFQ9bXWfA?si=QtLltRXuemeZMqsT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Game Title 2
-
+** Danganronpa 2
+Apparently Monomi had a little bit of trouble with that last monobeast, but we do have access to the final island and well seems there may be a few more clues here. Though we seem to get a beeg helping of questions for each answer we find. Also, is Nagito really planning on keeling someone?
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CjcCi-U-0Zo?si=J4LtvU74M1XitlGL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Copy and paste the five lines above for more titles
-DON'T forget to delete these two lines!!
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
+(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
 [[/~yayoi/images/schedules/20XX/XMon.png]]
 | Date | Time | What's streaming | Where its streaming |
