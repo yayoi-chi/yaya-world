@@ -24,7 +24,10 @@ Apparently Monomi had a little bit of trouble with that last monobeast, but we d
 * Next Week
 (summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
-[[/~yayoi/images/schedules/20XX/XMon.png]]
-| Date | Time | What's streaming | Where its streaming |
-|------+------+------------------+---------------------|
-|      |      |                  |                     |
+[[/~yayoi/images/schedules/2026/14Dec.png]]
+| Date   | Time             | What's streaming | Where its streaming |
+|--------+------------------+------------------+---------------------|
+| 14 Dec | 3 PM ET/12 PM PT | Art              | Twitch exclusive!   |
+|        | 10 PM ET/7 PM PT | Writing Workshop | Twitch and YouTube  |
+| 15 Dec | 3 PM ET/12 PM PT | Art              | Twitch exclusive!   |
+| 16 Dec | 3 PM ET/12 PM PT | Genshin Impact   | Twitch and YouTube  |
