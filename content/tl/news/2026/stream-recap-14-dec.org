@@ -1,0 +1,31 @@
+#+TITLE: Stream Recap: 14 Dec
+#+DATE: 2026-12-07T10:25:35-08:00
+#+DRAFT: false
+#+DESCRIPTION:
+#+TAGS[]: stream recap news
+#+KEYWORDS[]:
+#+SLUG:
+#+SUMMARY: Sinimulan na natin ang ilustrasyon ngayong Pasko! Hindi ako nakarating sa gusto ko,  pero maayos naman ang ating drawing sa tingin ko. Natuklasan din natin na si Arche ay isang half-elf. Kaya maaari na kaming gumamit ng totoong mahika ngayon at nagsimula kami ng isang bagong chapter sa Danganronpa 2. Bukas na ang huling isla! Ito na ba ang magiging huling kaso natin?
+
+* Art Streams
+Panahon na para magsimula ng isang bagong proyekto. May natuklasan na akong interesante noon, pero sa tingin ko naayos ko na ang lahat gamit ang aking Christmas dress. Pero hindi ko naman naabot ang gusto ko sa bagong piraso. May oras pa naman tayo kaya dapat ayos lang!
+* Game Streams
+Natuklasan natin na si Arche ay isang half-elf. Kaya maaari na kaming gumamit ng totoong mahika ngayon at nagsimula kami ng isang bagong chapter sa Danganronpa 2. Bukas na ang huling isla! Ito na ba ang magiging huling kaso natin?
+** Tales of Phantasia
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/a6CFQ9bXWfA?si=QtLltRXuemeZMqsT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Danganronpa 2
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CjcCi-U-0Zo?si=J4LtvU74M1XitlGL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Aalis ako kasama ang pamilya ko ngayong weekend, pero makakasama ko pa rin ang mga kitten ko! Magkakaroon tayo ng apat na stream sa tatlong araw. Isa na rito ang writing workshop. Sana maging isang mahusay akong guro. Manood nang live sa [[https://www.twitch.tv/yayoi_chi][Twitch]] at magsiyasat kayo ang aking arkibos sa [[https://odysee.com/@yayoivt:8][Odysee]].
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/2026/14Dec.png]]
+| Araw   | Oras             | Ano              | Saan                |
+|--------+------------------+------------------+---------------------|
+| 14 Dec | 3 PM ET/12 PM PT | Art              | Twitch eksklusibo!  |
+|        | 10 PM ET/7 PM PT | Writing Workshop | Twitch at YouTube   |
+| 15 Dec | 3 PM ET/12 PM PT | Art              | Twitch eksklusibo!  |
+| 16 Dec | 3 PM ET/12 PM PT | Genshin Impact   | Twitch at YouTube   |
