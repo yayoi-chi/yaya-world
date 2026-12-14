@@ -8,9 +8,9 @@
 #+SUMMARY: Sinimulan na natin ang ilustrasyon ngayong Pasko! Hindi ako nakarating sa gusto ko,  pero maayos naman ang ating drawing sa tingin ko. Natuklasan din natin na si Arche ay isang half-elf. Kaya maaari na kaming gumamit ng totoong mahika ngayon at nagsimula kami ng isang bagong chapter sa Danganronpa 2. Bukas na ang huling isla! Ito na ba ang magiging huling kaso natin?
 
 * Art Streams
-Natuklasan natin na si Arche ay isang half-elf. Kaya maaari na kaming gumamit ng totoong mahika ngayon at nagsimula kami ng isang bagong chapter sa Danganronpa 2. Bukas na ang huling isla! Ito na ba ang magiging huling kaso natin?
+Panahon na para magsimula ng isang bagong proyekto. May natuklasan na akong interesante noon, pero sa tingin ko naayos ko na ang lahat gamit ang aking Christmas dress. Pero hindi ko naman naabot ang gusto ko sa bagong piraso. May oras pa naman tayo kaya dapat ayos lang!
 * Game Streams
-We also managed to discover that Arche is a half-elf so we can use real magic now and we started a new chapter in Danganronpa 2. The last island is open! Will this be our last case?
+Natuklasan natin na si Arche ay isang half-elf. Kaya maaari na kaming gumamit ng totoong mahika ngayon at nagsimula kami ng isang bagong chapter sa Danganronpa 2. Bukas na ang huling isla! Ito na ba ang magiging huling kaso natin?
 ** Tales of Phantasia
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/a6CFQ9bXWfA?si=QtLltRXuemeZMqsT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
