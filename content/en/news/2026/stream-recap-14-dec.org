@@ -5,12 +5,12 @@
 #+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: We started this year's Christmas illustration! I didn't get as far as I wanted, but I think we did okay. We also managed to discover that Arche is a half-elf so we can use real magic now and we started a new chapter in Danganronpa 2. The last island is open! Will this be our last case?
 
 * Art Streams
 It was time to start a new project. I had discovered something interesting before though. Something that I think confused me a little when it comes to drawing jackets and blouses. I think I fixed everything with my Christmas dress at least. I didn't get as far as a wanted on the new piece though. We got time so it should be fine!
 * Game Streams
-
+We also managed to discover that Arche is a half-elf so we can use real magic now and we started a new chapter in Danganronpa 2. The last island is open! Will this be our last case?
 ** Tales of Phantasia
 After finally finding Arche we ended up with a half-elf in our party and that means someone who can use magic. I mean there is Klarth, but that's not the same thing. Arche also helped us board the right ship to get to the Mora Gallery, but, well some things happened and we ended up a bit side-tracked. Also, just where is this gallery!?
 #+begin_export html
@@ -22,7 +22,7 @@ Apparently Monomi had a little bit of trouble with that last monobeast, but we d
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CjcCi-U-0Zo?si=J4LtvU74M1XitlGL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
+Going away with family over the weekend, but I still have time to spend with my kittens! I'll be squeezing four streams into three days. One of these is a writing workshop. I hope I make a good teacher. Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
 #+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
 [[/~yayoi/images/schedules/2026/14Dec.png]]
 | Date   | Time             | What's streaming | Where its streaming |
