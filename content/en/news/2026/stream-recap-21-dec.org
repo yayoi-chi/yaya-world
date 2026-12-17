@@ -18,12 +18,10 @@ We started by showing how to outline a very basic story. Than how you could each
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/kfjCRQmPj6Y?si=l-7_DV_byPEa7JFK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-* Game Streams
-
-** Game Title 2
-
+* Game Stream
+I didn't accidentally do part of a quest I didn't need to do, no no no! Your princess is purfect, remember. We did make progress through the third act of Snezhnaya though. People are now putting their life forces into seals and I'm not sure how I feel about it. Of course, is voluntary (for most people), but do they really know the risks...
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/B4RpYZPOT6U?si=NEwWSLDn6aaXPJyu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
 ** Copy and paste the five lines above for more titles
 DON'T forget to delete these two lines!!
