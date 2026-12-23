@@ -6,15 +6,12 @@
 #+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: We made more progress on the Christmas illustration for this year. She's almost done and is shtinkin' adorable! I also did a first writing workshop for the RPG Maker event. I even fit in a game stream! Not a bad week.
 
 * Art Streams
-Yayai is turning out sooo kyuuute. I'd say I want to take her home, but I kinda already have Yayai at home. I am really liking the pose and actually thing it matches her very well. The dress is also turning out good. Maybe we'll even finish her by tomorrow!
-
-Every detail I had to this illustration just seems to make it cuter, and I love that. I mentioned last time that the only problem is that I can't take Yayai home because I already have Yayai at home, and that hasn't changed. I hope the people I give this illustration to also enjoy it!
-
+Yayai is turning out sooo kyuuute. I'd say I want to take her home, but I kinda already have Yayai at home. I am really liking the pose and actually think it matches her very well. The dress is also turning out good. I hope the people I give this illustration to also enjoy it!
 * Learning Stream
-We started by showing how to outline a very basic story. Than how you could each act in a way that helps you organize them for RPG Maker events. I basically wrote a new story, or at least part of one, with everynyan. I hope it gives many ideas on how to write RPGs!
+We started by showing how to outline a very basic story. Than how you could do each act in a way that helps you organize them for RPG Maker events. I basically wrote a new story, or at least part of one, with everynyan. I hope it gives many ideas on how to write RPGs!
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/kfjCRQmPj6Y?si=l-7_DV_byPEa7JFK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
@@ -23,12 +20,5 @@ I didn't accidentally do part of a quest I didn't need to do, no no no! Your pri
 #+begin_export html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/B4RpYZPOT6U?si=NEwWSLDn6aaXPJyu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Copy and paste the five lines above for more titles
-DON'T forget to delete these two lines!!
 * Next Week
-(summary here). Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]] within 72 hours
-#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
-[[/~yayoi/images/schedules/20XX/XMon.png]]
-| Date | Time | What's streaming | Where its streaming |
-|------+------+------------------+---------------------|
-|      |      |                  |                     |
+Due to my vacation, also the reason this post is late, there is no formal schedule for next week. Just keep an eye on [[https://www.twitch.tv/yayoi_chi][Twitch]] as I go live!

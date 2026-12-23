@@ -1,8 +1,23 @@
-#+TITLE: Stream Recap 21 Dec
+#+TITLE: Stream Recap: 21 Dec
 #+DATE: 2026-12-14T10:25:40-08:00
 #+DRAFT: false
 #+DESCRIPTION:
-#+TAGS[]:
+#+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: Mas marami tayong progreso sa Christmas illustration. Malapit na siyang matapos at ang bait-bait niya! Nag-workout din ako sa unang writing workshop para sa RPG Maker event. Nakasama pa nga ako sa game stream! Hindi naman masamang linggo 'to.
+
+* Art Streams
+Ang cute na cute ni Yayai. Gustong-gusto ko ang pose at sa tingin ko ay bagay na bagay ito sa kanya. Maganda rin ang kinalabasan ng damit. Magustuhan din ito ng mga taong bibigyan ko ng ilustrasyong ito!
+* Learning Stream
+Nagsimula tayo sa pamamagitan ng pagpapakita kung paano magbalangkas ng isang napakasimpleng kuwento. Kung paano mo magagawa ang bawat yugto sa paraang makakatulong sa iyo na isaayos ang mga ito para sa mga kaganapan sa RPG Maker. Sumulat ako ng isang bagong kuwento, o kahit man lang bahagi nito, gamit ang everynyan. Makapagbigay sana ito ng maraming ideya kung paano sumulat ng mga RPG!
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kfjCRQmPj6Y?si=l-7_DV_byPEa7JFK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Game Stream
+'di ko sinasadyang nagawa ang bahagi ng isang quest na hindi ko naman kailangang gawin, hindi, hindi! Perpekto ang prinsesa mo, tandaan mo. Pero may progreso naman tayo sa ikatlong yugto ng Snezhnaya.
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/B4RpYZPOT6U?si=NEwWSLDn6aaXPJyu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Dahil sa bakasyon ko, at dahil din sa nahuli ang post na ito, wala pang pormal na iskedyul para sa susunod na linggo. Abangan lang ang [[https://www.twitch.tv/yayoi_chi][Twitch]] habang ako'y magla-live!
