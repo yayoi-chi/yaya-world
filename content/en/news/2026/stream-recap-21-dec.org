@@ -1,0 +1,24 @@
+#+TITLE: Stream Recap: 21 Dec
+#+DATE: 2026-12-14T10:25:32-08:00
+#+DRAFT: false
+#+DRAFT: false
+#+DESCRIPTION:
+#+TAGS[]: stream recap news
+#+KEYWORDS[]:
+#+SLUG:
+#+SUMMARY: We made more progress on the Christmas illustration for this year. She's almost done and is shtinkin' adorable! I also did a first writing workshop for the RPG Maker event. I even fit in a game stream! Not a bad week.
+
+* Art Streams
+Yayai is turning out sooo kyuuute. I'd say I want to take her home, but I kinda already have Yayai at home. I am really liking the pose and actually think it matches her very well. The dress is also turning out good. I hope the people I give this illustration to also enjoy it!
+* Learning Stream
+We started by showing how to outline a very basic story. Than how you could do each act in a way that helps you organize them for RPG Maker events. I basically wrote a new story, or at least part of one, with everynyan. I hope it gives many ideas on how to write RPGs!
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kfjCRQmPj6Y?si=l-7_DV_byPEa7JFK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Game Stream
+I didn't accidentally do part of a quest I didn't need to do, no no no! Your princess is purfect, remember. We did make progress through the third act of Snezhnaya though. People are now putting their life forces into seals and I'm not sure how I feel about it. Of course, is voluntary (for most people), but do they really know the risks...
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/B4RpYZPOT6U?si=NEwWSLDn6aaXPJyu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Due to my vacation, also the reason this post is late, there is no formal schedule for next week. Just keep an eye on [[https://www.twitch.tv/yayoi_chi][Twitch]] as I go live!
