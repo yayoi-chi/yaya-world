@@ -1,0 +1,38 @@
+#+TITLE: Stream Recap: 28 Dec
+#+DATE: 2026-12-23T10:22:30-08:00
+#+DRAFT: false
+#+DESCRIPTION:
+#+TAGS[]: stream recap news
+#+KEYWORDS[]:
+#+SLUG:
+#+SUMMARY: Quite the week! I managed two game streams, a teaching stream, and an art stream all right after getting back from vacation. For art, we finished my Christmas illustration just before Christmas. For teaching, we learned about characters an how to find out and take notes about them. I even tried a new game this week! Next week is the last week of 2026 too!
+
+* Art Stream
+We did it kittens! I came back from vacation and managed a good stream. We finished the Christmas illustration. Yayai may have actually been a good choice for that pose. She is soo shtinkin' cute. I am very proud to present this to ya-ma and ya-pa this year.
+* Teaching Stream
+It was time to learn about characters! I go over how strategies for listing characters and the information you have on them. I also talk about the interview technique, which is a fun way to get practicing writing for your character while you gather information on them. I hope this is helpful!
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cmZKdTpJCXY?si=T_X1EqKurAaA54fX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Game Streams
+We started Silver Palace! Its a pretty game and I really like the whole vibe. I always kinda like the Victorian era in the west. That's when art was actually valued. That's not to say Tales of Phantasia isn't pretty in its own charming way. We made just a bit of progress in both after all!
+** Silver Palace
+We did quite a bit. We needed an assistant to help us with our cases and ended up with both a qualified assistant (who is working for free) and a maid who seemingly just wants to stay with us. We also have a few cases to try and crack. I suppose this is all in a day's work for a master detective. Still have more work to do though!
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HU2NVIRSMn0?si=aFc--3ZY-j4698j1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Tales of Phantasia
+It funny how much we forget once we stay away from a game for even just a little bit. I think I figured out what were doing though. We need to get all the elementals so we can be allowed into the Mora Gallery. We managed to get them all, probably in the complete wrong order, but we got them. It seems the gallery might be rather large though...
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0u0tNOu0DNs?si=98wrgb9Jss8J97cN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+It is the last week of 2026 and it isn't even a full week! Well, I guess it's time to check in on our 2026 roadmap and see what I should do for everynyan in 2027. Before that though, we'll draw a little together and get back to Silver Palace and Tales of Phantasia. Watch all live streams on [[https://www.twitch.tv/yayoi_chi][Twitch]] and check out the archives on [[https://odysee.com/@yayoivt:8][Odysee]]
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/2026/28Dec.png]]
+| Date   | Time             | What's streaming             | Where its streaming |
+|--------+------------------+------------------------------+---------------------|
+| 28 Dec | 3 PM ET/12 PM PT | Art                          | Twitch exclusive!   |
+| 29 Dec | 3 PM ET/12 PM PT | Silver Palace                | Twitch and YouTube  |
+| 30 Dec | 3 PM ET/12 PM PT | Tales of Phantasia           | Twitch and YouTube  |
+| 2 Jan  | 3 PM ET/12 PM PT | 2026 Review and 2027 Roadmap | Twitch and YouTube  |
