@@ -1,8 +1,36 @@
-#+TITLE: Stream Recap 28 Dec
+#+TITLE: Stream Recap: 28 Dec
 #+DATE: 2026-12-23T10:22:37-08:00
 #+DRAFT: false
 #+DESCRIPTION:
-#+TAGS[]:
+#+TAGS[]: stream recap news
 #+KEYWORDS[]:
 #+SLUG:
-#+SUMMARY:
+#+SUMMARY: Ang saya ng linggong ito! Nakapag-stream ako ng dalawang game stream, isang teaching stream, at isang art stream pagkatapos kong bumalik mula sa bakasyon. Para sa art, natapos natin ang aking Christmas illustration bago mag-Pasko. Para sa pagtuturo, natutunan natin ang tungkol sa mga karakter at kung paano sila malaman at magsulat ng mga tala tungkol sa kanila. Sinubukan ko pa nga ang isang bagong videogame ngayong linggo! Sa susunod na linggo na rin ang huling linggo ng 2026!
+
+* Art Stream
+Ang galing natin, mga kitten! Pagbalik ko galing bakasyon, nakapag-stream ako. Natapos natin ang Christmas illustration. Maaaring magandang pagpipilian si Yayai para sa pose na 'yan. Ang cute na cute niya talaga. Ipinagmamalaki kong iregalo ito kina ya-ma at ya-pa ngayong taon.
+* Teaching Stream
+Panahon na para matuto tungkol sa mga karakter! Tatalakayin ko ang mga estratehiya para sa paglilista ng mga karakter at ang impormasyong mayroon ka tungkol sa kanila. Tatalakayin ko rin ang tungkol sa pamamaraan ng panayam, na isang masayang paraan para magsanay sa pagsusulat para sa iyong karakter habang nangangalap ka ng impormasyon tungkol sa kanila. Sana ay makatulong ito!
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cmZKdTpJCXY?si=T_X1EqKurAaA54fX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Game Streams
+Sinimulan natin ang Silver Palace! Maganda ang videogame ng ito at gusto ko talaga ang buong vibe. Gusto ko ang panahon ng Victorian sa west. Doon talaga pinahahalagahan ang sining. Hindi ibig sabihin na 'di maganda ang Tales of Phantasia sa sarili nitong na paraan...
+** Silver Palace
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HU2NVIRSMn0?si=aFc--3ZY-j4698j1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+** Tales of Phantasia
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0u0tNOu0DNs?si=98wrgb9Jss8J97cN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+* Next Week
+Huling linggo na ng 2026 at wala pa ngang isang buong linggo! Aba, panahon na siguro para tingnan ang aking roadmap para sa 2026 at tingnan kung ano ang dapat kong gawin para sa lahat sa 2027. Bago iyon, mag-play muna tayo nang kaunti at babalik sa Silver Palace at Tales of Phantasia. Manood nang live sa [[https://www.twitch.tv/yayoi_chi][Twitch]] at magsiyasat kayo ang aking arkibos sa [[https://odysee.com/@yayoivt:8][Odysee]].
+#+attr_html: :align center :width 100% :title Next week's Schedule :alt Next week's schedule (see the table below)!
+[[/~yayoi/images/schedules/2026/28Dec.png]]
+| Araw   | Oras             | Ano                          | Saan                |
+|--------+------------------+------------------------------+---------------------|
+| 28 Dec | 3 PM ET/12 PM PT | Art                          | Twitch eksklusibo!  |
+| 29 Dec | 3 PM ET/12 PM PT | Silver Palace                | Twitch at YouTube   |
+| 30 Dec | 3 PM ET/12 PM PT | Tales of Phantasia           | Twitch at YouTube   |
+| 2 Jan  | 3 PM ET/12 PM PT | 2026 Review and 2027 Roadmap | Twitch at YouTube   |
