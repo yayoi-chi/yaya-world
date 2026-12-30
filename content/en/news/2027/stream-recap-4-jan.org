@@ -11,12 +11,12 @@
 It was time to start a new illustration for the new year. As in, it won't be done until 2027 ( > ~ < ) Not joking, but also not exactly serious. The kittens tried to guess the characters I would be drawing. They got Nao, but who is the second girl?
 * Game Streams
 
-** Game Title 1
-
+** Silver Palace
+We lost our assistant! I mean she didn't die or anything, she quit. I am not sure why. We don't suspect her anymore, but maybe she didn't like being suspected. Well we have made more progress on the Cinderella case. Next time, we learn more!
 #+begin_export html
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NMd6R2JkK0g?si=Q7fjnRwAkcvQEM8h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #+end_export
-** Game Title 2
+** Tales of Phantasia
 
 #+begin_export html
 
